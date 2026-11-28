@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+crm_accounts.json
+locations.json
